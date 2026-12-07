@@ -1,7 +1,7 @@
 # Mini-Shell-Implementation
 Mini Shell Implementation is a command-line shell developed using C programming that simulates basic Linux shell functionality. It supports command execution, process creation using fork(), program execution using exec(), and process management using wait(). This project demonstrates Linux system calls and process handling.
 
-## Project Description
+## Project Overview
 Mini Shell is a command-line interpreter developed using C programming that simulates basic Linux shell functionality. It allows users to enter and execute Linux commands. It uses system calls such as fork(), execvp(), and wait() to create processes, execute commands, and manage process synchronization.
 
 ## Features
@@ -26,6 +26,22 @@ Mini Shell is a command-line interpreter developed using C programming that simu
 | wait() | Waits for child process completion |
 | exit() | Terminates the shell |
 
+
+
+## Compilation
+```bash
+make
+```
+
+## Execution
+```bash
+./minishell
+```
+
+## Clean
+```bash
+make clean
+```
 
 ## Learning Outcomes
 - Understanding Linux system calls.
